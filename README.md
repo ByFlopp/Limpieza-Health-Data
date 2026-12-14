@@ -28,6 +28,7 @@ grupos de registros mediante reducción de dimensionalidad y agrupamiento.
 | EP1 · Exploración y preprocesamiento | [`01_limpieza_health_data.ipynb`](notebooks/01_limpieza_health_data.ipynb) | Dataset limpio, sin nulos ni valores implausibles |
 | EP3 · Machine Learning supervisado | [`02_modelamiento_supervisado.ipynb`](notebooks/02_modelamiento_supervisado.ipynb) | Ningún modelo supera a su línea base: el conjunto no contiene señal predictiva ([detalle](#ep3--modelamiento-supervisado)) |
 | EP5 · Aprendizaje no supervisado | [`03_aprendizaje_no_supervisado.ipynb`](notebooks/03_aprendizaje_no_supervisado.ipynb) | No existen grupos naturales: los únicos grupos reproducen los niveles de `Activity Level` ([detalle](#ep5--aprendizaje-no-supervisado)) |
+| **EFT · Informe técnico final** | [`04_informe_final_EFT.ipynb`](notebooks/04_informe_final_EFT.ipynb) | Las tres etapas integradas en un solo informe, con su correspondencia con la pauta, conclusiones generales y referencias. **Es el documento que se entrega y se lleva a la defensa** |
 | Resumen visual | [`proceso_y_decisiones_EV2.html`](reports/proceso_y_decisiones_EV2.html) | Proceso, decisiones clave y resultados de ambas etapas en una sola página |
 | Resumen visual EP5 | [`proceso_y_decisiones_EV3.html`](reports/proceso_y_decisiones_EV3.html) | Proceso, decisiones (D15 a D24) y resultados del aprendizaje no supervisado |
 
@@ -447,7 +448,8 @@ Limpieza-Health-Data/
 ├── notebooks/
 │   ├── 01_limpieza_health_data.ipynb            EP1: limpieza y preprocesamiento
 │   ├── 02_modelamiento_supervisado.ipynb        EP3: regresión y clasificación
-│   └── 03_aprendizaje_no_supervisado.ipynb      EP5: reducción de dimensionalidad y agrupamiento
+│   ├── 03_aprendizaje_no_supervisado.ipynb      EP5: reducción de dimensionalidad y agrupamiento
+│   └── 04_informe_final_EFT.ipynb               EFT: informe técnico final que integra las tres etapas
 │
 ├── reports/
 │   ├── proceso_y_decisiones_EV2.html            resumen visual de la EP1 y la EP3
@@ -466,6 +468,7 @@ Limpieza-Health-Data/
 | [`01_limpieza_health_data.ipynb`](notebooks/01_limpieza_health_data.ipynb) | Código, gráficos y justificación de cada decisión |
 | [`02_modelamiento_supervisado.ipynb`](notebooks/02_modelamiento_supervisado.ipynb) | Modelos de regresión y clasificación, validación cruzada, prueba de permutación y selección |
 | [`03_aprendizaje_no_supervisado.ipynb`](notebooks/03_aprendizaje_no_supervisado.ipynb) | Selección de características, PCA y t-SNE, K-Means, jerárquico y DBSCAN, índices de validación interna, referencia por permutación y control positivo |
+| [`04_informe_final_EFT.ipynb`](notebooks/04_informe_final_EFT.ipynb) | Informe final de la EFT: portada, introducción, correspondencia con la pauta, declaración de uso de IA, las tres etapas como partes 1 a 3, conclusiones generales y referencias |
 | [`proceso_y_decisiones_EV2.html`](reports/proceso_y_decisiones_EV2.html) | Resumen visual de ambas etapas: proceso, decisiones con su fundamento y resultados. Se abre directamente en el navegador, sin conexión |
 | [`proceso_y_decisiones_EV3.html`](reports/proceso_y_decisiones_EV3.html) | Resumen visual de la EP5: selección de características, reducción de dimensionalidad, agrupamiento, validación y registro de decisiones D15 a D24. Se abre directamente en el navegador |
 
@@ -478,6 +481,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/01_limpieza_health_data.ipynb
 jupyter notebook notebooks/02_modelamiento_supervisado.ipynb
 jupyter notebook notebooks/03_aprendizaje_no_supervisado.ipynb
+jupyter notebook notebooks/04_informe_final_EFT.ipynb
 ```
 
 Las celdas deben ejecutarse en orden: cada apartado opera sobre el DataFrame producido
@@ -489,6 +493,10 @@ según el equipo, por la búsqueda de hiperparámetros de los Random Forest, y l
 4 minutos, por el t-SNE, los árboles jerárquicos y las réplicas por permutación. La primera celda de
 código imprime las versiones de las librerías, que deben coincidir con `requirements.txt`
 para reproducir exactamente los resultados.
+
+El informe final `04_informe_final_EFT.ipynb` reúne el contenido de los otros tres notebooks en
+un solo documento, por lo que su ejecución completa suma la de los tres (entre 4 y 12 minutos según el equipo). Debe
+abrirse desde `notebooks/`, porque la parte 1 lee el CSV con una ruta relativa.
 
 ---
 
