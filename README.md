@@ -487,16 +487,16 @@ jupyter notebook notebooks/04_informe_final_EFT.ipynb
 Las celdas deben ejecutarse en orden: cada apartado opera sobre el DataFrame producido
 por el anterior. Las rutas son relativas a `notebooks/`, de modo que los notebooks deben
 abrirse desde ese directorio. Los notebooks 02 y 03 parten del CSV original y no dependen de
-los archivos generados por el 01; si se abren fuera del repositorio (por ejemplo, en Google
-Colab), descargan ese CSV desde GitHub. La ejecución completa del 02 toma entre 2 y 7 minutos
+los archivos generados por el 01. Si cualquiera de los notebooks se abre fuera del repositorio
+(por ejemplo, en Google Colab), descarga ese CSV desde GitHub. La ejecución completa del 02 toma entre 2 y 7 minutos
 según el equipo, por la búsqueda de hiperparámetros de los Random Forest, y la del 03 unos
 4 minutos, por el t-SNE, los árboles jerárquicos y las réplicas por permutación. La primera celda de
 código imprime las versiones de las librerías, que deben coincidir con `requirements.txt`
 para reproducir exactamente los resultados.
 
 El informe final `04_informe_final_EFT.ipynb` reúne el contenido de los otros tres notebooks en
-un solo documento, por lo que su ejecución completa suma la de los tres (entre 4 y 12 minutos según el equipo). Debe
-abrirse desde `notebooks/`, porque la parte 1 lee el CSV con una ruta relativa.
+un solo documento, por lo que su ejecución completa suma la de los tres (entre 4 y 12 minutos según el equipo). Si se abre
+fuera del repositorio (por ejemplo, descargado desde AVA), también descarga el CSV desde GitHub.
 
 ---
 
